@@ -8,13 +8,84 @@
       name="description"
       content="Keep a clear record of the things around you. Recognize photos, customize categories, and connect your AI."
     />
+    <link rel="canonical" href="https://things.integ.life/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Integ.Life" />
+    <meta property="og:title" content="Things · Every thing you own, easy to find" />
+    <meta property="og:description" content="Keep a clear record of the things around you. Recognize photos, customize categories, and connect your AI." />
+    <meta property="og:url" content="https://things.integ.life/" />
+    <meta property="og:image" content="https://things.integ.life/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://things.integ.life/og.png" />
     <link rel="icon" href="/things.svg" type="image/svg+xml" />
     <title>Things · My belongings</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Things",
+        "url": "https://things.integ.life/",
+        "description": "Keep a clear record of the things around you. Recognize photos, customize categories, and connect your AI through MCP.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "inLanguage": "en",
+        "image": "https://things.integ.life/og.png",
+        "featureList": [
+          "Suggest a category and prefill visible labels from a photo",
+          "Custom categories with their own fields",
+          "MCP access so an AI assistant can organize and record items",
+          "Shared spaces with group viewer or editor permissions",
+          "Home model: rooms and storage zones linked to items"
+        ],
+        "isPartOf": { "@type": "WebSite", "name": "Integ.Life", "url": "https://integ.life/" }
+      }
+    </script>
+    <style>
+      /* Static landing for crawlers and no-JS visitors. React replaces #root on mount; the delayed reveal
+         keeps it from flashing on normal loads. */
+      #seo-static { animation: seo-static-in 0s linear 1s both; max-width: 1020px; margin: 0 auto; padding: 64px 24px;
+        font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #24382f; }
+      @keyframes seo-static-in { from { visibility: hidden; } to { visibility: visible; } }
+      #seo-static h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.1; margin: 8px 0 20px; }
+      #seo-static h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+      #seo-static h3 { font-size: 1rem; margin: 0 0 4px; }
+      #seo-static .seo-eyebrow { font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: #5d6b63; }
+      #seo-static ul.seo-features { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+      #seo-static dt { font-weight: 600; margin-top: 14px; }
+      #seo-static dd { margin: 4px 0 0; }
+      #seo-static a { color: #244e3c; }
+    </style>
   <script src="/analytics.js?v=3" defer></script>
   <script type="module" crossorigin src="/assets/index-8YdQTSLd.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-C_r5F0Z9.css">
 </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main id="seo-static">
+        <p class="seo-eyebrow">A place for your things</p>
+        <h1>Things: every thing you own, easy to find</h1>
+        <p>Things is a private inventory for supplies, tools, electronics, or anything you want to remember. Take a photo and keep the details together. Your personal items and photos are private to your account; sign in with an Integ.Life account to start.</p>
+        <ul class="seo-features">
+          <li><h3>Start with a photo</h3><p>Identify items from packaging and labels and suggest a suitable category. Recognition results are suggestions you confirm before saving.</p></li>
+          <li><h3>Details that fit</h3><p>Each category has its own fields: track material and weight for supplies, or brand and model for devices.</p></li>
+          <li><h3>Connect your AI</h3><p>Use MCP to let your AI help organize and record your items. It works on the same collection you see in the browser.</p></li>
+        </ul>
+        <p>You can also create shared spaces and give Integ.Life groups viewer or editor access, invite someone to help manage your personal collection, and draw a home model so items can be found by room or storage zone.</p>
+        <h2>FAQ</h2>
+        <dl>
+          <dt>Who can see my items?</dt>
+          <dd>Personal items and their photos are private to your account. Items are shared only when you move them into a shared space, and only with the groups you authorize for that space.</dd>
+          <dt>Does photo recognition save anything automatically?</dt>
+          <dd>No. A photo produces a suggested category and prefilled fields; you review and confirm them before the item is saved.</dd>
+          <dt>How do I connect ChatGPT, Claude or another AI client?</dt>
+          <dd>Things has an MCP server at <code>https://things-api.integ.life/mcp</code>. Connect with OAuth or create a credential in the app's AI connections page; you can revoke it at any time.</dd>
+          <dt>Do I need JavaScript?</dt>
+          <dd>Yes. The Things app runs in your browser; this page is a short summary for visitors without JavaScript.</dd>
+        </dl>
+        <p>Part of <a href="https://integ.life/">Integ.Life</a>.</p>
+      </main>
+    </div>
   </body>
 </html>
