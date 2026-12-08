@@ -1,1 +1,1 @@
-{"schema": "integ.life/build-version/v1", "repository": "integ-life/things", "service": "things.integ.life", "version": "git-e8bee7dbcb9b", "commit": "e8bee7dbcb9b3e478ab14be8e0b3a18f3e0f1d11", "builtAt": "2026-12-06T04:16:46.108246+00:00", "dirty": false, "uiVersion": "0.6.1"}
+{"schema": "integ.life/build-version/v1", "repository": "integ-life/things", "service": "things.integ.life", "version": "git-a4536cc960b6", "commit": "a4536cc960b60a6a60618d137fef1da25ae0bc4d", "builtAt": "2026-12-08T12:12:54.492623+00:00", "dirty": false, "uiVersion": "0.6.1"}
